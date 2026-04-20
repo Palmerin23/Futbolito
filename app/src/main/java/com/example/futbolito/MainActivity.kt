@@ -13,11 +13,14 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContent {
+            // Aplicamos el tema visual del proyecto
             FutbolitoTheme {
+                // Surface es como la hoja donde dibujamos las cosas
                 Surface(
                     modifier = Modifier.fillMaxSize(),
                     color = MaterialTheme.colorScheme.background
                 ) {
+
                     FutbolitoGameScreen()
                 }
             }
